@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-🎓 BS Computer Science Student  
+🎓 BS Software Engineering Graduate  
 📚 Currently learning **HTML, CSS & JavaScript**  
 🌱 Exploring **MERN Stack Development**  
 💡 Passionate about creating responsive and user-friendly websites.  
