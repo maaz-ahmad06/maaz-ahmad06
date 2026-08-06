@@ -1,103 +1,93 @@
-# 👋 Hi, I'm Maaz Ahmad
+<h1 align="center">Hi there, I'm Maaz Ahmad 👋</h1>
 
-<div align="center">
-
-### 💻 Software Engineer | 🌐 Aspiring MERN Stack Developer
-
-[<img src="https://readme-typing-svg.demolab.com?](https://readme-typing-svg.demolab.com/?lines=Hello+World)font=Poppins&weight=600&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=Welcome+to+My+GitHub!;Frontend+Developer+in+Learning;Future+MERN+Stack+Developer;Always+Learning+New+Things+🚀" />
-
-</div>
-
----
-
-## 🚀 About Me
-
-🎓 BS Software Engineering Graduate  
-📚 Currently learning **HTML, CSS & JavaScript**  
-🌱 Exploring **MERN Stack Development**  
-💡 Passionate about creating responsive and user-friendly websites.  
-🎯 Goal: Become a Professional Full Stack MERN Developer.
-
----
-
-## 🛠️ Tech Stack
+<h3 align="center">BS Software Engineering Student | Aspiring MERN Stack Developer 🚀</h3>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Learning+Full+Stack+Web+Development;HTML+%2B+CSS+%2B+Bootstrap+%E2%9C%94;JavaScript+in+Progress...;Soon%3A+MERN+Stack+Developer" alt="Typing SVG" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode" />
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/maaz-ahmad-a71830414/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:maazahmad21988@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/maaz-ahmad06">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-## 📊 GitHub Stats
+### 🧑‍💻 About Me
+
+- 🎓 I have completed my **BS in Software Engineering**
+- 🌱 Currently learning **Full Stack MERN Web Development** (MongoDB, Express, React, Node.js)
+- 💻 **HTML, CSS & Bootstrap** — Completed ✅
+- ⚡ **JavaScript** — Almost done, still sharpening my skills
+- 🎯 Building real projects to practice everything I learn
+- 📫 Reach me at **maazahmad21988@gmail.com**
+
+---
+
+### 🛠️ Tech Stack & Tools
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=maaz-ahmad06&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=maaz-ahmad06&theme=tokyonight"/>
-
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react,nodejs,mongodb,express,git,github,vscode" />
 </p>
 
 ---
 
-## 📈 Most Used Languages
+### 🚀 Featured Project
+
+<table>
+  <tr>
+    <td width="100%">
+      <h3>🏛️ Architecture Company Website</h3>
+      <p>
+        A complete, responsive front-end website built for a fictional architecture firm — 
+        featuring a blueprint-themed design, smooth loading animations, a filterable project gallery, 
+        and elegant imagery. Built entirely with <b>HTML, CSS & JavaScript</b>.
+      </p>
+      <p>
+        <a href="https://github.com/maaz-ahmad06"><img src="https://img.shields.io/badge/View%20Repository-2E9EF7?style=for-the-badge&logo=github&logoColor=white"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+> 💡 *More projects — including class assignments and web development practice work — are available on my GitHub profile below.*
+
+---
+
+### 📊 GitHub Stats
 
 <p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=maaz-ahmad06&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maaz-ahmad06&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maaz-ahmad06&layout=compact&theme=tokyonight"/>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=maaz-ahmad06&theme=tokyonight&hide_border=true" />
+</p>
 
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=maaz-ahmad06&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
 
 ---
 
-## 🎯 Current Goals
-
-- ✅ Master HTML & CSS
-- 🔄 Learn JavaScript Deeply
-- 🚀 Build Responsive Websites
-- 📦 Learn React.js
-- 🌐 Learn Node.js & Express.js
-- 🍃 Master MongoDB
-- 💼 Become a MERN Stack Developer
-
----
-
-## 📂 Featured Projects
-
-✨ Coming Soon...
-
-- 🌐 Portfolio Website
-- 🏨 Hotel Management Website
-- 📝 Blog Website
-- 🎮 JavaScript Projects
-- 🛒 E-Commerce Website
-
----
-
-## 🌍 Connect With Me
+### 📈 Contribution Graph
 
 <p align="center">
-
-<a href="https://github.com/maaz-ahmad06">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://linkedin.com/in/maaz-ahmad06">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=maaz-ahmad06&theme=tokyo-night&hide_border=true" />
 </p>
 
 ---
 
-<div align="center">
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=maaz-ahmad06&style=for-the-badge&color=2E9EF7" />
+</p>
 
-### ⭐ Thanks for visiting my GitHub Profile!
-
-*"Keep Learning • Keep Building • Never Give Up"* 🚀
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,100:7B68EE&height=120&section=footer"/>
-
-</div>
+<h3 align="center">💬 "Consistency beats intensity — one commit at a time."</h3>
