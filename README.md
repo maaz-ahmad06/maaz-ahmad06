@@ -3,7 +3,7 @@
 <h3 align="center">BS Software Engineering Graduate | Frontend Developer | Learning MERN Stack 🚀</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=%F0%9F%9A%80+Frontend+Development+Complete;%E2%9C%85+HTML+%2B+CSS+%2B+Bootstrap+%2B+JS+%2B+TypeScript;%F0%9F%93%9A+Now+Learning%3A+Backend+%26+MERN+Stack;%F0%9F%8E%AF+Soon%3A+Full+Stack+MERN+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=%F0%9F%9A%80+Frontend+Development+Complete;%E2%9C%85+HTML+%2B+CSS+%2B+Bootstrap+%2B+JS+%2B+TS;%F0%9F%93%9A+Now+Learning%3A+Backend+%26+MERN+Stack;%F0%9F%8E%AF+Soon%3A+Full+Stack+MERN+Developer" alt="Typing SVG" />
 </p>
 
 <p align="center">
