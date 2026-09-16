@@ -1,9 +1,9 @@
 <h1 align="center">Hi there, I'm Maaz Ahmad 👋</h1>
 
-<h3 align="center">BS Software Engineering Graduate | Frontend Developer | Learning MERN Stack 🚀</h3>
+<h3 align="center">BS Software Engineering Graduate | Full Stack MERN Developer 🚀</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=%F0%9F%9A%80+Frontend+Development+Complete;%E2%9C%85+HTML+%2B+CSS+%2B+Bootstrap+%2B+JS+%2B+TS;%F0%9F%93%9A+Now+Learning%3A+Backend+%26+MERN+Stack;%F0%9F%8E%AF+Soon%3A+Full+Stack+MERN+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=%F0%9F%9A%80+Full+Stack+MERN+Developer;%E2%9C%85+HTML+%2B+CSS+%2B+Bootstrap+%2B+JS+%2B+TS;%E2%9C%85+React+%2B+Node.js+%2B+Express+%2B+MongoDB;%F0%9F%92%BB+Building+Real+World+Projects" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -26,9 +26,9 @@
 ### 🧑‍💻 About Me
 
 - 🎓 I have completed my **BS in Software Engineering**
-- ✅ **Frontend Development Complete** — HTML, CSS, Bootstrap, JavaScript & TypeScript
-- 🌱 Currently learning **Backend & Full Stack MERN Development** (MongoDB, Express, React, Node.js)
-- 🎯 Building real projects to practice everything I learn
+- ✅ **Full Stack MERN Development Complete** — HTML, CSS, Bootstrap, JavaScript, TypeScript, React, Node.js, Express & MongoDB
+- 💻 Now a **Full Stack MERN Developer**, building real-world web applications
+- 🎯 Constantly building projects to sharpen my skills further
 - 📫 Reach me at **maazahmad21988@gmail.com**
 
 ---
