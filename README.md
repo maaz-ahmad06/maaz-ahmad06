@@ -59,37 +59,16 @@
   </tr>
 </table>
 
-> 💡 *More projects — including class assignments and web development practice work — are available on my GitHub profile below.*
+> 💡 *More projects — including class assignments and web development practice work — are available in my repositories.*
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=maaz-ahmad06&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maaz-ahmad06&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+### 🔥 GitHub Streak
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=maaz-ahmad06&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=maaz-ahmad06&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
 ---
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=maaz-ahmad06&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=maaz-ahmad06&style=for-the-badge&color=2E9EF7" />
-</p>
 
 <h3 align="center">💬 "Consistency beats intensity — one commit at a time."</h3>
